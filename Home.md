@@ -1,1 +1,19 @@
-Welcome to the howl wiki!
+# On this wiki
+
+Welcome to the Howl wiki! The following pages are maintained here:
+
+* [[Howl bundles]] - list of external bundles for Howl.
+
+# Elsewhere
+
+Here is a list of other resources for Howl:
+
+* The [Howl website](https://howl.io).
+* The official [Howl documentation](https://howl.io/doc).
+* The [Gitter chatroom](https://gitter.im/howl-editor/howl).
+* The [Howl subreddit](https://reddit.com/r/howleditor).
+* The [Vimeo channel](https://vimeo.com/channels/836790).
+
+
+
+
