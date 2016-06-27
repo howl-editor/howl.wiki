@@ -1,5 +1,6 @@
-# List of external bundles for Howl
+# List of external bundles
 
+#### Language bundles
 * Rust language bundle
   - https://github.com/vegai/howl/tree/rust/ (*WIP*)
   - https://github.com/abaez/howl-rust (*WIP*)
@@ -8,6 +9,7 @@
 * L.B.Stanza language bundle
   - https://github.com/MadcapJake/howl-stanza-bundle
 
+#### Themes
 * Themes from rokf
   - https://github.com/rokf/howl_themes
 
