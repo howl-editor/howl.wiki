@@ -18,3 +18,7 @@
 
 * Two Adapta themes from MadcapJake
   - https://github.com/MadcapJake/madcap_themes
+
+#### Other
+* TODO comment navigation
+  - https://github.com/rokf/todos
