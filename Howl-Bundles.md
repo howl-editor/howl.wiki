@@ -8,7 +8,7 @@
 * L.B.Stanza language bundle
   - https://github.com/MadcapJake/howl-stanza-bundle
 
-* Three themes from rokf
+* Themes from rokf
   - https://github.com/rokf/howl_themes
 
 * Two Adapta themes from MadcapJake
