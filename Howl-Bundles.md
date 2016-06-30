@@ -22,3 +22,6 @@
 #### Other
 * TODO comment navigation
   - https://github.com/rokf/todos
+
+* LÖVE mode (*WIP*)
+  - https://github.com/rokf/love2D
