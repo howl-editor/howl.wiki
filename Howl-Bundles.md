@@ -1,30 +1,24 @@
-# List of external bundles
+> #### NOTE
+> If a bundle has a **+** sign in the **WIP** category it means that it is not yet ready to be used.
 
 #### Language bundles
-* Rust
-  - https://github.com/vegai/howl/tree/rust/ (*WIP*)
-  - https://github.com/abaez/howl-rust (*WIP*)
-  - See also issue [#224](https://github.com/howl-editor/howl/issues/224)
-
-* L.B.Stanza
-  - https://github.com/MadcapJake/howl-stanza-bundle
-
-* Rockspec (LuaRocks)
-  - https://github.com/rokf/rockspec
-
-* Elm
-  - https://github.com/rokf/elm
+| Language | URL | WIP |
+| --- | --- | --- |
+| Rust | https://github.com/vegai/howl/tree/rust/ | + |
+| Rust | https://github.com/abaez/howl-rust | + |
+| Rust | https://github.com/howl-editor/howl/issues/224 | |
+| L.B.Stanza | https://github.com/MadcapJake/howl-stanza-bundle | |
+| Rockspec | https://github.com/rokf/rockspec | |
+| Elm | https://github.com/rokf/elm | |
 
 #### Themes
-* Themes from rokf
-  - https://github.com/rokf/howl_themes
-
-* Two Adapta themes from MadcapJake
-  - https://github.com/MadcapJake/madcap_themes
+| Note | URL | WIP |
+| --- | --- | --- |
+| Themes from rokf | https://github.com/rokf/howl_themes | |
+| Two Adapta themes from MadcapJake | https://github.com/MadcapJake/madcap_themes | |
 
 #### Other
-* TODO comment navigation
-  - https://github.com/rokf/todos
-
-* LÖVE mode (*WIP*)
-  - https://github.com/rokf/love2D
+| Note | URL | WIP |
+| --- | --- | --- |
+| TODO navigation | https://github.com/rokf/todos | |
+| LÖVE mode | https://github.com/rokf/love2D | |
