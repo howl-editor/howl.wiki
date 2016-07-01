@@ -12,6 +12,9 @@
 * Rockspec (LuaRocks)
   - https://github.com/rokf/rockspec
 
+* Elm
+  - https://github.com/rokf/elm
+
 #### Themes
 * Themes from rokf
   - https://github.com/rokf/howl_themes
