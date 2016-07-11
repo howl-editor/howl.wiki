@@ -10,6 +10,7 @@
 | L.B.Stanza | https://github.com/MadcapJake/howl-stanza-bundle | |
 | Rockspec | https://github.com/rokf/rockspec | |
 | Elm | https://github.com/rokf/elm | |
+| Felix | https://github.com/felix-lang/felix/tree/master/src/misc/howl | |
 
 #### Themes
 | Note | URL | WIP |
