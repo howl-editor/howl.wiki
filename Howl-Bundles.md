@@ -9,8 +9,8 @@
 | Rust | https://github.com/howl-editor/howl/issues/224 | |
 | Toml | https://github.com/abaez/howl-toml | |
 | L.B.Stanza | https://github.com/MadcapJake/howl-stanza-bundle | |
-| Rockspec | https://github.com/rokf/rockspec | |
-| Elm | https://github.com/rokf/elm | |
+| Rockspec | https://github.com/rokf/howl-rockspec | |
+| Elm | https://github.com/rokf/howl-elm | |
 | Felix | https://github.com/felix-lang/felix/tree/master/src/misc/howl | |
 | Fish | https://github.com/abaez/howl-fish | |
 
@@ -23,5 +23,4 @@
 #### Other
 | Note | URL | WIP |
 | --- | --- | --- |
-| TODO navigation | https://github.com/rokf/todos | |
-| LÖVE mode | https://github.com/rokf/love2D | |
+| LÖVE mode | https://github.com/rokf/howl-love2d | |
