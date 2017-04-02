@@ -19,6 +19,7 @@
 | --- | --- | --- |
 | Themes from rokf | https://github.com/rokf/howl_themes | |
 | Two Adapta themes from MadcapJake | https://github.com/MadcapJake/madcap_themes | |
+| Green theme from its-suun | https://github.com/its-suun/howl-green | |
 
 #### Other
 | Note | URL | WIP |
