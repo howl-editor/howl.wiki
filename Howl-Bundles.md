@@ -13,6 +13,8 @@
 | Elm | https://github.com/rokf/howl-elm | |
 | Felix | https://github.com/felix-lang/felix/tree/master/src/misc/howl | |
 | Fish | https://github.com/abaez/howl-fish | |
+| NASM Assembly | https://github.com/kirbyfan64/howl-nasm | |
+| Clang based completion| https://github.com/kirbyfan64/howl-autoclang | |
 
 #### Themes
 | Note | URL | WIP |
