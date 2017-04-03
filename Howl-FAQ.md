@@ -14,6 +14,8 @@ Option 2: Add code like the following to your init file:
 howl.config.theme = 'Monokai'
 ```
 
+The `theme` configuration variable is specified above. To see a list of all available variables, run the `set` command.
+
 # Key bindings
 
 ## How can I add a new key binding to an existing command?
@@ -32,21 +34,35 @@ Run the `describe-key` command. This opens a special buffer which shows the keys
 
 ## Can I use Vim keybindings?
 
-Yes. Run the command `vi-on`. To make this setting permanent add the following to your init file. (TBD)
+Yes. Run the command `vi-on`. To make this setting permanent add the following to your init file:
 
-## How do I change keybindings for Vim normal and insert modes?
-
+```
+howl.signal.connect(`app-ready`, function() { howl.command.vi_on() })
+```
 # Themes 
 
 ## How do I change my theme?
 
+Press `ctrl_x` and type `set theme=` to see the list of available themes. Select one and press `enter`. 
+
 # Editing
 
-## How do I configure tabs and tab width?
+## How do I configure the tab width?
+
+The indentation is specified by the `indent` configuration variable. To set it to any value, say 4, run `set indent@global=4`.
 
 ## Can I disable autocompletion within comments?
 
+Yes. Use the configuration variable `completion_skip_auto_within` which is a comma separated list of styles. To disable completion within comments use `set completion_skip_auto_within@global=comment`.
+
 # Extending
 
-## Can I add hooks to events, e.g., calling a function when saving a file or entering a mode?
+## How can I add hooks to events, e.g., calling a function when saving a file or entering a mode?
 
+Hooks are defined using the `howl.signal` module. Here is an example that prints a message every time a file is saved:
+
+```
+howl.signal.connect('buffer-saved', function(buffer) {print('saved a buffer')})
+```
+
+The list of all available signals can be seen by running the `describe-signal` command.
