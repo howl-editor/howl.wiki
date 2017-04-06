@@ -43,7 +43,7 @@ howl.signal.connect(`app-ready`, function() { howl.command.vi_on() })
 
 ## How do I change my theme?
 
-Press `ctrl_x` and type `set theme=` to see the list of available themes. Select one and press `enter`. 
+Press `alt_x` to open the command line and type `set theme=` to see the list of available themes. Select one and press `enter`. 
 
 # Editing
 
