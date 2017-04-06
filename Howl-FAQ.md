@@ -6,9 +6,9 @@ Press `alt_x` to open the command line and type `set theme=` to see the list of 
 
 This `theme` setting directly corresponds to the variable `howl.config.theme`, which can be accessed programmatically in your init file. The same applies for every other setting available via the `set` command.
 
-## Where is my init config file?
+## Where is my init file?
 
-The init config file is located in `~/.howl/` and called either `init.moon` or `init.lua`, depending on which language you prefer.
+The init config file is located in `~/.howl/` and called either `init.moon` or `init.lua`, depending on which language you prefer. The init file is loaded and executed every time Howl is started.
 
 ## How can I permanently save my settings modified by the `set` command?
 
