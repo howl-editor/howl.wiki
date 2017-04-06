@@ -1,12 +1,18 @@
-# Configuration files
+# Configuration
 
-## Where is the init config file?
+## How do I change my theme?
+
+Press `alt_x` to open the command line and type `set theme=` to see the list of available themes. Select one and press `enter`. 
+
+This `theme` setting directly corresponds to the variable `howl.config.theme`, which can be accessed programmatically in your init file. The same applies for every other setting available via the `set` command.
+
+## Where is my init config file?
 
 The init config file is located in `~/.howl/` and called either `init.moon` or `init.lua`, depending on which language you prefer.
 
 ## How can I permanently save my settings modified by the `set` command?
 
-Option 1: Run the `save-config` command. This saves *all* current global settings into `~/.howl/system/config.lua`. This file is loaded on restarts and is overridden by any settings in your init file.
+Option 1: Run the `save-config` command. This saves *all* current global settings into `~/.howl/system/config.lua`. Note that this is **not** your init file and not meant to be edited by hand. The `config.lua` file is automatically loaded on restarts and is overridden by any settings in your init file.
 
 Option 2: Add code like the following to your init file:
 
@@ -15,6 +21,10 @@ howl.config.theme = 'Monokai'
 ```
 
 The `theme` configuration variable is specified above. To see a list of all available variables, run the `set` command.
+
+# What are all the configuration variables available?
+
+To see a list of all variables, press `alt_x` to open the command line and type `set ` (with trailing space). This shows a completion list of all variables with descriptions ([screenshot](http://howl.io/images/screenshots/monokai/configuration.png)).
 
 # Key bindings
 
@@ -39,13 +49,6 @@ Yes. Run the command `vi-on`. To make this setting permanent add the following t
 ```
 howl.signal.connect(`app-ready`, function() { howl.command.vi_on() })
 ```
-# Themes 
-
-## How do I change my theme?
-
-Press `alt_x` to open the command line and type `set theme=` to see the list of available themes. Select one and press `enter`. 
-
-This `theme` setting directly corresponds to the variable `howl.config.theme`, which can be accessed programmatically in your init file. The same applies for every other setting available via the `set` command.
 
 # Editing
 
