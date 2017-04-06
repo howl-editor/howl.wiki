@@ -54,7 +54,7 @@ howl.signal.connect(`app-ready`, function() { howl.command.vi_on() })
 
 ## How do I configure the tab width?
 
-The indentation is specified by the `indent` configuration variable. To set it to any value, say 4, run `set indent@global=4`.
+The indentation is specified by the `indent` configuration variable. To set it to any value, say 4, run `set indent=4`.
 
 ## Can I disable autocompletion within comments?
 
