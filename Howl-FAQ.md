@@ -10,19 +10,19 @@ This `theme` setting directly corresponds to the variable `howl.config.theme`, w
 
 The init config file is located in `~/.howl/` and called either `init.moon` or `init.lua`, depending on which language you prefer. The init file is loaded and executed every time Howl is started.
 
-## How can I permanently save my settings modified by the `set` command?
+## How can I save the configuration modified by the `set` command?
 
-Option 1: Run the `save-config` command. This saves *all* current global settings into `~/.howl/system/config.lua`. Note that this is **not** your init file and not meant to be edited by hand. The `config.lua` file is automatically loaded on restarts and is overridden by any settings in your init file.
+**Option 1**: Run the `save-config` command. This saves *all* current global settings into `~/.howl/system/config.lua`. Note that this is **not** your init file and not meant to be edited by hand. The `config.lua` file is automatically loaded on restarts and is overridden by any settings in your init file.
 
-Option 2: Add code like the following to your init file:
+**Option 2**: Add code like the following to your init file:
 
 ```moon
 howl.config.theme = 'Monokai'
 ```
 
-The `theme` configuration variable is specified above. To see a list of all available variables, run the `set` command.
+The above example uses the Howl API to set the `theme` configuration.
 
-# What are all the configuration variables available?
+## What are all the configuration variables available?
 
 To see a list of all variables, press `alt_x` to open the command line and type `set ` (with trailing space). This shows a completion list of all variables with descriptions ([screenshot](http://howl.io/images/screenshots/monokai/configuration.png)).
 
