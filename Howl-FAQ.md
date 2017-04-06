@@ -45,6 +45,8 @@ howl.signal.connect(`app-ready`, function() { howl.command.vi_on() })
 
 Press `alt_x` to open the command line and type `set theme=` to see the list of available themes. Select one and press `enter`. 
 
+This `theme` setting directly corresponds to the variable `howl.config.theme`, which can be accessed programmatically in your init file. The same applies for every other setting available via the `set` command.
+
 # Editing
 
 ## How do I configure the tab width?
