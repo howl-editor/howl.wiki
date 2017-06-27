@@ -1,6 +1,4 @@
 #### Language bundles
-- [Rust](https://github.com/abaez/howl-rust)
-- [Rust](https://github.com/howl-editor/howl/issues/224)
 - [Toml](https://github.com/abaez/howl-toml)
 - [L.B.Stanza](https://github.com/MadcapJake/howl-stanza-bundle)
 - [Rockspec](https://github.com/rokf/howl-rockspec)
