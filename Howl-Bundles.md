@@ -1,6 +1,7 @@
 #### Language bundles
 - [Toml](https://github.com/abaez/howl-toml)
 - [L.B.Stanza](https://github.com/MadcapJake/howl-stanza-bundle)
+- [Citrine](https://github.com/MadcapJake/howl-citrine-bundle)
 - [Rockspec](https://github.com/rokf/howl-rockspec)
 - [Elm](https://github.com/rokf/howl-elm)
 - [Felix](https://github.com/felix-lang/felix/tree/master/src/misc/howl)
@@ -15,4 +16,7 @@
 - [Green theme from its-suun](https://github.com/its-suun/howl-green)
 
 #### Other
+- [Aisu](https://github.com/kirbyfan64/aisu)
 - [LÖVE](https://github.com/rokf/howl-love2d)
+- [Howl Proj](https://github.com/kirbyfan64/howl-proj)
+- [Todos](https://github.com/rokf/todos)
