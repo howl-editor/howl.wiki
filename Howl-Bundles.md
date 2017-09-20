@@ -1,3 +1,5 @@
+Howl ships with a large number of built-in bundles for various languages and tasks. This is a list of additional bundles maintained outside of Howl.
+
 #### Language bundles
 - [Toml](https://github.com/abaez/howl-toml)
 - [L.B.Stanza](https://github.com/MadcapJake/howl-stanza-bundle)
@@ -9,6 +11,7 @@
 - [NASM Assembly](https://github.com/kirbyfan64/howl-nasm)
 - [Clang based completion](https://github.com/kirbyfan64/howl-autoclang)
 - [Terra](https://github.com/rokf/howl-terra)
+- [Lua Server Pages](https://github.com/nilnor/howl-lsp-bundle)
 
 #### Themes
 - [Themes from rokf](https://github.com/rokf/howl_themes)
