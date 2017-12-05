@@ -50,7 +50,7 @@ Yes. Run the command `vi-on`. To make this setting permanent add the following t
 howl.signal.connect(`app-ready`, function() { howl.command.vi_on() })
 ```
 
-## Can I simulate a comand palette similar to Atom or Sublime Text?
+## Can I get a comand palette similar to Atom or Sublime Text?
 This function resembles the behaviour of `Ctrl-Shift-P` in Atom or Sublime Text to open the command pallette and makes it easy to explore the available commands. 
 
 As the keystrokes are shown next to the command it is also helpful to memorise the keystrokes.
