@@ -50,6 +50,19 @@ Yes. Run the command `vi-on`. To make this setting permanent add the following t
 howl.signal.connect(`app-ready`, function() { howl.command.vi_on() })
 ```
 
+## Can I simulate a comand palette similar to Atom or Sublime Text?
+This function resembles the behaviour of Ctrl-Shift-P in Atom or Sublime Text to open the command pallette and makes it easy to explore the available commands. 
+
+As the keystrokes are shown next to the command it is also helpful to memorise the keystrokes.
+
+In your `init.moon` add this code:
+```
+-- open command select list together with the command line when F1 is pressed
+howl.bindings.push f1: -> howl.command.run howl.interact.select_command!
+```
+When you press F1 the comand select will open. You can replace `f1` with any other key if you like.
+This code gives the same result as pressing `Alt-x` and then `TAB`.
+
 # Editing
 
 ## How do I configure the tab width?
