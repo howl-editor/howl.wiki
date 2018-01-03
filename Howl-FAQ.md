@@ -44,10 +44,19 @@ Run the `describe-key` command. This opens a special buffer which shows the keys
 
 ## Can I use Vim keybindings?
 
-Yes. Run the command `vi-on`. To make this setting permanent add the following to your init file:
+Yes. Run the command `vi-on`. To make this setting permanent, you can add one of the following stanzas to the init file you're using:
 
+Lua (init.lua):
+
+```lua
+howl.signal.connect('app-ready', function() howl.command.vi_on() end)
 ```
-howl.signal.connect(`app-ready`, function() { howl.command.vi_on() })
+
+Moonscript (init.moon):
+
+```moonscript
+howl.signal.connect 'app-ready', ->
+  howl.command.vi_on!
 ```
 
 ## Can I get a comand palette similar to Atom or Sublime Text?
