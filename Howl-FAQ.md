@@ -26,6 +26,10 @@ The above example uses the Howl API to set the `theme` configuration.
 
 To see a list of all variables, press `alt_x` to open the command line and type `set ` (with trailing space). This shows a completion list of all variables with descriptions ([screenshot](http://howl.io/images/screenshots/monokai/configuration.png)).
 
+## Can I use custom fonts?
+
+Yes, starting with 0.6 you can use custom fonts by putting them in a fonts directory within your Howl configuration directory (typically this would be `~/.howl/fonts`).
+
 # Key bindings
 
 ## How can I add a new key binding to an existing command?
