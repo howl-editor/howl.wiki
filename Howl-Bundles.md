@@ -14,9 +14,9 @@ Howl ships with a large number of built-in bundles for various languages and tas
 - [Lua Server Pages](https://github.com/nilnor/howl-lsp-bundle)
 
 #### Themes
-- [Themes from rokf](https://github.com/rokf/howl_themes)
+- [Themes by rokf](https://github.com/rokf/howl_themes)
 - [Two Adapta themes from MadcapJake](https://github.com/MadcapJake/madcap_themes)
-- [Green theme from its-suun](https://github.com/its-suun/howl-green)
+- [Green theme by suun](https://github.com/its-suun/howl-green)
 
 #### Other
 - [Aisu](https://github.com/kirbyfan64/aisu)
