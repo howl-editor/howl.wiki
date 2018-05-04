@@ -23,3 +23,4 @@ Howl ships with a large number of built-in bundles for various languages and tas
 - [LÖVE](https://github.com/rokf/howl-love2d)
 - [Howl Proj](https://github.com/kirbyfan64/howl-proj)
 - [Todos](https://github.com/rokf/todos)
+- [howl-web](https://github.com/therainingmonkey/howl-web)
