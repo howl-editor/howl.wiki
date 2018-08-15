@@ -34,13 +34,24 @@ Yes, starting with 0.6 you can use custom fonts by putting them in a fonts direc
 
 ## How can I add a new key binding to an existing command?
 
-Add code like the following to your init file:
+Add code like the following to your init.lua file:
 
-```
+```lua
 howl.bindings.push({'editor' : {'ctrl_e': 'howl-moon-eval'}})
 ```
+Here the `ctrl_e` specifies the keystroke of pressing `Ctrl` and `e` together and binds it to the `howl-moon-eval` command.
 
-Here the `ctrl_e` specifies the keystroke of pressing `Ctrl` and `E` together and binds it to the `howl-moon-eval` command.
+If you use a init.moon file, a similar example in moonscript looks like this:
+
+```moon
+howl.bindings.push { ctrl_q: 'quit'
+                     f1: -> howl.command.run howl.interact.select_command!
+                   }
+```
+
+The first line binds `Ctrl` and `e` to quit the editor.
+The second line opens the command line and enables the command search immediately and binds that to the key `F1`.
+
 
 ## How do I find the keystroke name for a key combination?
 
@@ -63,17 +74,17 @@ howl.signal.connect 'app-ready', ->
   howl.command.vi_on!
 ```
 
-## Can I get a comand palette similar to Atom or Sublime Text?
-This function resembles the behaviour of `Ctrl-Shift-P` in Atom or Sublime Text to open the command pallette and makes it easy to explore the available commands. 
+## Can I get a command palette similar to Atom or Sublime Text?
+This function resembles the behavior of `Ctrl-Shift-P` in Atom or Sublime Text to open the command pallette and makes it easy to explore the available commands. 
 
-As the keystrokes are shown next to the command it is also helpful to memorise the keystrokes.
+As the keystrokes are shown next to the command it is also helpful to memorize the keystrokes.
 
 In your `init.moon` add this code:
 ```
 -- open command select list together with the command line when F1 is pressed
 howl.bindings.push f1: -> howl.command.run howl.interact.select_command!
 ```
-When you press F1 the comand select will open. You can replace `f1` with any other key if you like.
+When you press F1 the command select will open. You can replace `f1` with any other key if you like.
 This code gives the same result as pressing `Alt-x` and then `TAB`.
 
 # Editing
@@ -82,7 +93,7 @@ This code gives the same result as pressing `Alt-x` and then `TAB`.
 
 The indentation is specified by the `indent` configuration variable. To set it to any value, say 4, run `set indent=4`.
 
-## Can I disable autocompletion within comments?
+## Can I disable auto-completion within comments?
 
 Yes. Use the configuration variable `completion_skip_auto_within` which is a comma separated list of styles. To disable completion within comments use `set completion_skip_auto_within@global=comment`.
 
