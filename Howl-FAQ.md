@@ -49,8 +49,8 @@ howl.bindings.push { ctrl_q: 'quit'
                    }
 ```
 
-The first line binds `Ctrl` and `e` to quit the editor.
-The second line opens the command line and enables the command search immediately and binds that to the key `F1`.
+- The first line binds `Ctrl` and `q` to quit the editor.
+- The second line opens the command line and enables the command search immediately and binds that to the key `F1`.
 
 Additional key bindings can be added to the table between the brackets { }.
 
