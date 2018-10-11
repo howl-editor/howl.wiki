@@ -13,6 +13,7 @@ Howl ships with a large number of built-in bundles for various languages and tas
 - [Terra](https://github.com/rokf/howl-terra)
 - [Lua Server Pages](https://github.com/nilnor/howl-lsp-bundle)
 - [Pony](https://gitlab.com/MarcusE1W/howl-pony) - A lexer for the Pony language
+- [Elixir](https://gitlab.com/MarcusE1W/howl-elixir) - A lexer for Elixir
 
 #### Themes
 - [Themes by rokf](https://github.com/rokf/howl_themes)
