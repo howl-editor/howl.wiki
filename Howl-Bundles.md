@@ -20,6 +20,7 @@ Howl ships with a large number of built-in bundles for various languages and tas
 - [Two Adapta themes from MadcapJake](https://github.com/MadcapJake/madcap_themes)
 - [Green theme by suun](https://github.com/its-suun/howl-green)
 - [EastEnd theme by marcuse1w](https://gitlab.com/MarcusE1W/marcus-howl-themes) Intended to work well on notebooks in different light conditions.
+- [Nord theme by TSnake41](https://gitlab.com/TSnake41/howl-nord)
 
 #### Other
 - [Aisu](https://github.com/kirbyfan64/aisu)
