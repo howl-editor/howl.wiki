@@ -4,6 +4,7 @@ Welcome to the Howl wiki! The following pages are maintained here:
 
 * [[Howl bundles]] - list of external bundles for Howl.
 * [[Howl FAQ]] - WIP FAQ
+* [[Developer How-to]]
 
 # Elsewhere
 
