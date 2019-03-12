@@ -1,8 +1,12 @@
+
 # Profiling
 
 Profiling can reveal performance issues or tight loops. Steps to profile:
 
-1. Copy the following code in a buffer and `howl-moon-eval` it. 
+1. Copy the following code in a buffer and `howl-moon-eval` it.
+   - select the entire text
+   - press `ctrl_x` and type 'howl-moon-eval', then `enter`
+   - press `escape` to close the popup showing the result
 2. Press `f2` to start the profiler
 3. Perform action that you want to profile
 4. Press `f3` to stop the profiler and print a report
