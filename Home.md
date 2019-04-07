@@ -6,6 +6,10 @@ Welcome to the Howl wiki! The following pages are maintained here:
 * [[Howl FAQ]] - WIP FAQ.
 * [[Profiling How-to]] - how to profile performance issues.
 
+# Possible future features
+
+* [[The Command Interaction Refactor]] 
+
 # Elsewhere
 
 Here is a list of other resources for Howl:
