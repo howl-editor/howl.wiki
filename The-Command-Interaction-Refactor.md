@@ -54,7 +54,7 @@ Simple interactions, such as reading some text from the user are implemented dir
 CommandLine <-> TextReader
 ```
 
-More complex interactions are implemented as *generic views*. This means the view is further customized when the view object is initialized. There are three such views currently implemented - `ExplorerView`, `ConsoleView` and `SearchView`, described below.
+More complex interactions are implemented as *generic views*. This means the view is further customized when the view object is instantiated. There are three such views currently implemented - `ExplorerView`, `ConsoleView` and `SearchView`, described below. Note that from the perspective of the `CommandLine` there is no difference between a simple and complex interaction - the both implement the view API. The three custom views only make it easy to create views that implement specific interaction styles.
 
 #### ExplorerView
 
