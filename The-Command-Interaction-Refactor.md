@@ -64,7 +64,11 @@ The ExplorerView is a generic command line view used to present and allow the us
  CommandLine <-> ExplorerView -> Explorer
 ```
 
-The Explorer object itself has no knowledge of the command line, but only implements the explorer API methods such as `display_items()` (which returns a list of items, each of which can also implement the explorer API). Note that the explorer does not call into the view, all calls are one way. All the explorer style interactions are implemented as Explorer [instances](https://github.com/howl-editor/howl/tree/command-interaction-refactor/lib/howl/explorers), for example DirectoryExplorer implements the Explorer API on top of the file system.
+The Explorer object itself has no knowledge of the command line, but only implements the explorer API methods such as `display_items()` (which returns a list of items, each of which can also implement the explorer API). Note that the explorer does not call into the view, all calls are one way. All the explorer style interactions are implemented as Explorer [instances](https://github.com/howl-editor/howl/tree/command-interaction-refactor/lib/howl/explorers), for example DirectoryExplorer implements the Explorer API on top of the file system. One useful feature of ExplorerViews is they can refresh themselves when you press `ctrl_r`. This lets the user see newly added files and buffers to an already open explorer.
+
+The above is a simplified description. The ExplorerView works with an array of Explorer objects not just a single one. The array represents a path from a root object to the currently displayed node. Pressing `backspace` goes up the path to the previous node. Navigating down by selection adds a new node to this stack. Some API features make the ExplorerView jump to a completely new stack (e.g. while file browsing, typing `~/` goes to the users home directory, irrespective of where your current location is). The ExplorerView is the most complex of all the generic views. It also supports previews of the currently selected item. However it is a very common style of interaction and used by a lot of interactions. Simple lists are just special cases of nested lists.
+
+Because Explorer objects have no dependency on the command line itself, they could be used in the future in other contexts. E.g. maybe we can display them in special ActionBuffers or ListBuffers.
 
 #### ConsoleView
 
