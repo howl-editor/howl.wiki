@@ -1,4 +1,4 @@
-This page describes the new interaction and command line system. Currently implemented in the `command-interaction-refactor` branch and not merged in master.
+This page describes the new interaction and command line system. Currently implemented in the [`command-interaction-refactor` branch](https://github.com/howl-editor/howl/tree/command-interaction-refactor) and not merged in master.
 
 # Motivation
 
