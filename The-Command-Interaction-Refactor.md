@@ -14,7 +14,7 @@ The command line internals and API have been completely reimplemented.
 
 All existing functionality has been reimplemented, but some commands work differently. E.g. the `buffer-grep` and `buffer-replace` commands now use the same code and both show a list of matches in the bottom panel. 
 
-## The interact module
+## The `interact` Module
 
 The interact module is now just a registry of functions with no dependency on the command line.
 
@@ -75,6 +75,22 @@ The `ConsoleView` is a generic command line view that allows the user to type co
 The SearchView is a generic command line view that allows the user to search or replace chunks of text. It is initialized with a `search` and optionally, a `replace` function. The search function must return an iterator of `Chunk` objects. These are displayed by the search view in a condensed list on the bottom and previewed via highlights in a buffer on the top. The `replace` function, if provided allows preview based replacement for each `Chunk`. The view allows hiding the bottom list using `alt_s`.
 
 The `buffer-search` and `buffer-replace` command use the `SearchView`.
+
+## Contextual Help
+
+The help system that shows a popup when you press `f1` was embedded in the command line module. This is now a completely separate [module](https://github.com/howl-editor/howl/blob/command-interaction-refactor/lib/howl/ui/help_context.moon) and can be used in other places. The `HelpContext` is an object that stores help text and keystroke help. The `get_buffer()` method returns a nicely rendered ActionBuffer that contains all the help. 
+
+These `HelpContext` objects can be passed around and merged. This is used by the command module and some command line interactions. Merging is useful when multiple shortcut keys are active from different parts of code that are not tightly coupled. The help from the outer code can be passed into the inner code where it can be merged with a local help object.
+
+## The `command` Module
+
+The command module has been adjusted to use the new interaction and command panel system. There is a slight change in the command registration API. E.g. see [changes to app_commands.moon](https://github.com/howl-editor/howl/compare/command-interaction-refactor#diff-77caba0f6692220cc070e2d1e69bec05). The `input` function now takes an `opts` table where the `text`, `prompt` and `help` fields are passed explicitly. There were previously implicit which made the command module tightly coupled to the command line. This way the `input` implementation is free to choose any method to display the text and prompt. All current implementations just pass these through to the command line, via the interaction.
+
+The `input` function returns a single argument only, and the handler now only accepts a single argument only. The only affected command is `exec` which has been adjusted to use a single table with two fields rather than two parameters.
+
+### Command History
+
+There is a new function `get_input_text` that can be provided by the registered command. This should convert the final result (returned by input and fed into the handler) to a text representation. This is used by the command module to determine the text representation of the input. This input_text is then recorded along with the command name in the command history. Some results such as Files and strings are automatically convertible to text. See [get_input_text](https://github.com/howl-editor/howl/compare/command-interaction-refactor#diff-fce55399252d4b0a53a2414f3965aa22R109). This makes the history decoupled form the command line itself, though it still handles the common cases where some text or a file is returned by the command line.
 
 ## Tests
 
