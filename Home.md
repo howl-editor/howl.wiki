@@ -12,7 +12,7 @@ Welcome to the Howl wiki! The following pages are maintained here:
 
 # Upgrade guides
 
-* [[Upgrading to 0.7]]
+* [[Upgrading to version 0.7]]
 
 # Elsewhere
 
