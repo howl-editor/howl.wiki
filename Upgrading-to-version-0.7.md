@@ -1,3 +1,5 @@
+*WIP*
+
 The major backwards incompatible change in upgrading to 0.7 is [[The Command Interaction Refactor]].
 
 ## The `command` module
