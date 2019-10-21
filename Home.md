@@ -10,10 +10,6 @@ Welcome to the Howl wiki! The following pages are maintained here:
 
 * [[The Command Interaction Refactor]] 
 
-# Upgrade guides
-
-* [[Upgrading to version 0.7]]
-
 # Elsewhere
 
 Here is a list of other resources for Howl:
