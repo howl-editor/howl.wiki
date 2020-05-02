@@ -29,3 +29,4 @@ Howl ships with a large number of built-in bundles for various languages and tas
 - [Howl Proj](https://github.com/kirbyfan64/howl-proj)
 - [Todos](https://github.com/rokf/todos)
 - [howl-web](https://github.com/therainingmonkey/howl-web)
+- [howl-ctags](https://github.com/dgaw/howl-ctags) - "Go to definition" powered by ctags.
