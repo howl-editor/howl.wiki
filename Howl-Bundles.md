@@ -15,6 +15,7 @@ Howl ships with a large number of built-in bundles for various languages and tas
 - [Pony](https://gitlab.com/MarcusE1W/howl-pony) - A bundle for the Pony language with syntax highlighting, snippets, auto-indentation and Inspector for error messages.
 - [Elixir](https://gitlab.com/MarcusE1W/howl-elixir) - A lexer for Elixir
 - [Howl-Intero](https://github.com/dgaw/howl-intero) - Improved Haskell editing support through Intero (IDE-like features)
+- [howl-parkour](https://repo.or.cz/howl-parkour.git) - Structured editing for Lisps
 
 #### Themes
 - [Themes by rokf](https://github.com/rokf/howl_themes)
